@@ -60,3 +60,4 @@ $ctest = '.\.tools\cmake\cmake-4.2.1-windows-x86_64\bin\ctest.exe'
 
 実施結果、未実施項目、既知事項、SHA-256は [V1_0_RELEASE_RECORD.md](V1_0_RELEASE_RECORD.md) を参照してください。初期Build PoCの履歴は [BUILD_POC_RESULTS.md](BUILD_POC_RESULTS.md) に残しています。
 
+設計と検証の参照先は [基本設計](02_basic_design.md)・[詳細設計](03_detailed_design.md)・[テスト計画](04_test_plan.md) です。
